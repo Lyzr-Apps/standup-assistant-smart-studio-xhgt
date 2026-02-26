@@ -1,0 +1,34 @@
+{
+  "agent_name": "Meeting Workflow Manager",
+  "agent_id": "69a06c351f45ca6c05d394a7",
+  "description": "Coordinates calendar reading, Teams session creation, and Slack reminder/note-collection workflows; aggregates confirmation status from all sub-agents",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "calendar_status": "string",
+    "teams_status": "string",
+    "slack_status": "string",
+    "meeting_title": "string",
+    "meeting_time": "string",
+    "attendees": [
+      "string"
+    ],
+    "teams_link": "string",
+    "slack_channel": "string",
+    "overall_status": "string"
+  },
+  "example_response": {
+    "calendar_status": "sample string",
+    "teams_status": "sample string",
+    "slack_status": "sample string",
+    "meeting_title": "sample string",
+    "meeting_time": "sample string",
+    "attendees": [
+      "sample string"
+    ],
+    "teams_link": "sample string",
+    "slack_channel": "sample string",
+    "overall_status": "sample string"
+  }
+}

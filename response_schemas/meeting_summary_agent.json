@@ -1,0 +1,24 @@
+{
+  "agent_name": "Meeting Summary Agent",
+  "agent_id": "69a06c36d48649433b1a514d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "meeting_title": "string",
+    "meeting_date": "string",
+    "participants": ["string"],
+    "key_decisions": ["string"],
+    "action_items": [
+      {
+        "task": "string",
+        "owner": "string",
+        "deadline": "string"
+      }
+    ],
+    "blockers": ["string"],
+    "discussion_highlights": ["string"],
+    "summary": "string",
+    "status": "string"
+  }
+}

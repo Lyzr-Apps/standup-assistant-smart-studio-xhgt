@@ -1,0 +1,118 @@
+{
+  "agents": {
+    "meeting_workflow_manager": {
+      "agent_id": "69a06c351f45ca6c05d394a7",
+      "name": "Meeting Workflow Manager",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "69a06c18ac5c576d39b890f5",
+        "69a06c19d48649433b1a514b",
+        "69a06c1ab03cd3703a6344dc"
+      ],
+      "tools": [],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "calendar_reader_agent": {
+      "agent_id": "69a06c18ac5c576d39b890f5",
+      "name": "Calendar Reader Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "managed_by": "69a06c351f45ca6c05d394a7",
+      "tools": [
+        {
+          "tool_name": "googlecalendar",
+          "tool_source": "composio",
+          "actions": [
+            "GOOGLECALENDAR_FIND_EVENT",
+            "GOOGLECALENDAR_LIST_CALENDARS",
+            "GOOGLECALENDAR_LIST_EVENTS"
+          ]
+        }
+      ],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "teams_session_agent": {
+      "agent_id": "69a06c19d48649433b1a514b",
+      "name": "Teams Session Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "managed_by": "69a06c351f45ca6c05d394a7",
+      "tools": [
+        {
+          "tool_name": "msteams",
+          "tool_source": "composio",
+          "actions": [
+            "MSTEAMS_LIST_TEAMS",
+            "MSTEAMS_LIST_CHANNELS",
+            "MSTEAMS_SEND_CHANNEL_MESSAGE"
+          ]
+        }
+      ],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "slack_notifier_agent": {
+      "agent_id": "69a06c1ab03cd3703a6344dc",
+      "name": "Slack Notifier Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_by": "69a06c351f45ca6c05d394a7",
+      "tools": [
+        {
+          "tool_name": "slack",
+          "tool_source": "composio",
+          "actions": [
+            "SLACK_CHAT_POST_MESSAGE",
+            "SLACK_FIND_CHANNELS",
+            "SLACK_LIST_ALL_CHANNELS"
+          ]
+        }
+      ],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "meeting_summary_agent": {
+      "agent_id": "69a06c36d48649433b1a514d",
+      "name": "Meeting Summary Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "tools": [
+        {
+          "tool_name": "slack",
+          "tool_source": "composio",
+          "actions": [
+            "SLACK_CHAT_POST_MESSAGE",
+            "SLACK_FIND_CHANNELS",
+            "SLACK_FETCH_CONVERSATION_HISTORY",
+            "SLACK_LIST_ALL_CHANNELS"
+          ]
+        }
+      ],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    }
+  }
+}

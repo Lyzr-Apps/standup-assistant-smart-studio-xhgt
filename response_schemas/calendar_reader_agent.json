@@ -1,0 +1,18 @@
+{
+  "agent_name": "Calendar Reader Agent",
+  "agent_id": "69a06c18ac5c576d39b890f5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "event_title": "string",
+    "event_time": "string",
+    "event_end_time": "string",
+    "attendees": ["string"],
+    "description": "string",
+    "calendar_id": "string",
+    "event_id": "string",
+    "location": "string",
+    "status": "string"
+  }
+}

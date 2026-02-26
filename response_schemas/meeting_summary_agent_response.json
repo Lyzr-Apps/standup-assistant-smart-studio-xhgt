@@ -1,0 +1,58 @@
+{
+  "agent_name": "Meeting Summary Agent",
+  "agent_id": "69a06c36d48649433b1a514d",
+  "description": "Collects standup notes submitted via Slack, compiles them with meeting context, and generates a structured discussion summary with action items and decisions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "meeting_title": "string",
+    "meeting_date": "string",
+    "participants": [
+      "string"
+    ],
+    "key_decisions": [
+      "string"
+    ],
+    "action_items": [
+      {
+        "task": "string",
+        "owner": "string",
+        "deadline": "string"
+      }
+    ],
+    "blockers": [
+      "string"
+    ],
+    "discussion_highlights": [
+      "string"
+    ],
+    "summary": "string",
+    "status": "string"
+  },
+  "example_response": {
+    "meeting_title": "sample string",
+    "meeting_date": "sample string",
+    "participants": [
+      "sample string"
+    ],
+    "key_decisions": [
+      "sample string"
+    ],
+    "action_items": [
+      {
+        "task": "sample string",
+        "owner": "sample string",
+        "deadline": "sample string"
+      }
+    ],
+    "blockers": [
+      "sample string"
+    ],
+    "discussion_highlights": [
+      "sample string"
+    ],
+    "summary": "sample string",
+    "status": "sample string"
+  }
+}

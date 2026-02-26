@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Meeting Event",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Meeting Workflow Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "calendar_agent",
+      "type": "Agent",
+      "label": "Calendar Reader Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "teams_agent",
+      "type": "Agent",
+      "label": "Teams Session Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "slack_agent",
+      "type": "Agent",
+      "label": "Slack Notifier Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "summary_agent",
+      "type": "Agent",
+      "label": "Meeting Summary Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Result Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "calendar_agent" },
+    { "source": "manager_agent", "target": "teams_agent" },
+    { "source": "manager_agent", "target": "slack_agent" },
+    { "source": "input_node", "target": "summary_agent" },
+    { "source": "calendar_agent", "target": "output_node" },
+    { "source": "teams_agent", "target": "output_node" },
+    { "source": "slack_agent", "target": "output_node" },
+    { "source": "summary_agent", "target": "output_node" }
+  ]
+}

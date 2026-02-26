@@ -1,0 +1,14 @@
+{
+  "agent_name": "Teams Session Agent",
+  "agent_id": "69a06c19d48649433b1a514b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "teams_meeting_link": "string",
+    "team_name": "string",
+    "channel_name": "string",
+    "message_sent": "string",
+    "status": "string"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "agent_name": "Slack Notifier Agent",
+  "agent_id": "69a06c1ab03cd3703a6344dc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "channel_name": "string",
+    "reminder_sent": "string",
+    "note_prompt_sent": "string",
+    "tagged_users": ["string"],
+    "message_content": "string",
+    "status": "string"
+  }
+}
